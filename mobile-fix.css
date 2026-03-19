@@ -29,7 +29,23 @@
         max-width: 100vw !important;
         box-sizing: border-box !important;
     }
-    
+    .contact-info{
+        width:94% !important;
+    }
+    .contact-method {
+        gap: 0.5rem !important;
+    padding: 0.5rem !important;
+    }
+    .method-icon {
+    width: 50px !important;
+    height: 50px !important;
+    }
+    .method-value {
+        font-size: 13px !important;
+    }
+    .scroll-indicator {
+        bottom:2px;
+    }
     /* Fix floating elements that might overflow */
     .floating-badge {
         position: relative !important;
